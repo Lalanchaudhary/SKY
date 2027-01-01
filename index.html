@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Plan your next shoot with SKY STUDIO. Ask about availability and the 15% offer on WhatsApp.">
-<title>SKY STUDIO | Shoot enquiries</title>
+<meta name="description" content="Plan your next event with Sky Event Organisation. Ask about availability and the 15% offer on WhatsApp.">
+<title>Sky Event Organisation | Event Planning &amp; Bookings</title>
 <style>
 * { box-sizing:border-box }
 body { margin:0; background:#faf6ee; color:#1c2833; font:1rem/1.5 system-ui,sans-serif }
@@ -62,21 +62,21 @@ gtag('config', 'AW-18665564299');
 </script>
 </head>
 <body id="top">
-<header><span class="brand">SKY STUDIO</span><a href="https://wa.me/918477993629?text=Hi%20SKY%20STUDIO%21%20I%E2%80%99d%20like%20to%20know%20more%20about%20booking%20a%20shoot%20and%20the%2015%25%20offer.">Booking enquiry</a></header>
+<header><span class="brand">Sky Event Organisation</span><a href="https://wa.me/918477993629?text=Hi%20Sky%20Event%20Organisation!%20Could%20you%20share%20your%20availability%2C%20pricing%20and%20details%20of%20the%2015%25%20offer%20for%20my%20event%3F">Booking enquiry</a></header>
 <main>
-<section class="hero" aria-label="Studio introduction">
-<div><h1>Let’s plan<br><em>your shoot.</em></h1>
-<p>Have a date in mind or an idea you want to try? Chat with SKY STUDIO about availability, pricing and the 15% offer.</p>
-<a class="button" href="https://wa.me/918477993629?text=Hi%20SKY%20STUDIO%21%20I%E2%80%99d%20like%20to%20know%20more%20about%20booking%20a%20shoot%20and%20the%2015%25%20offer.">Enquire on WhatsApp ↗</a></div>
+<section class="hero" aria-label="Event planning">
+<div><h1>Let’s plan<br><em>your event.</em></h1>
+<p>Planning a wedding, birthday party or corporate event? Send us your date on WhatsApp to check availability and ask about our 15% offer.</p>
+<a class="button" href="https://wa.me/918477993629?text=Hi%20Sky%20Event%20Organisation!%20Could%20you%20share%20your%20availability%2C%20pricing%20and%20details%20of%20the%2015%25%20offer%20for%20my%20event%3F">Enquire on WhatsApp ↗</a></div>
 <div class="poster" aria-label="15% off"><strong>15%</strong><span>off</span></div>
 </section>
-<section id="booking"><div><h2>Tell us what<br>you have in mind.</h2><p>Include your preferred date and location for a more specific quote. You can review your message in WhatsApp before sending.</p></div>
-<form id="enquiry"><label for="details">Your enquiry</label>
-<textarea id="details" maxlength="1200" required>Hi SKY STUDIO! I’d like to know more about booking a shoot and the 15% offer.</textarea>
+<section id="booking"><div><h2>Tell us about<br>your event.</h2><p>For a tailored quote, include the occasion, date, location and expected number of guests. You can review your message in WhatsApp before sending.</p></div>
+<form id="enquiry"><label for="details">Event details</label>
+<textarea id="details" maxlength="1200" required>Hi Sky Event Organisation! Could you share your availability, pricing and details of the 15% offer for my event?</textarea>
 <button class="button" type="submit">Continue to WhatsApp ↗</button>
 <p id="status" role="status"></p></form></section>
-</main><footer><span class="brand">SKY STUDIO</span><a href="#top">Back to top ↑</a></footer>
-<a class="whatsapp-float" href="https://wa.me/918477993629?text=Hi%20SKY%20STUDIO%21%20I%E2%80%99d%20like%20to%20know%20more%20about%20booking%20a%20shoot%20and%20the%2015%25%20offer." aria-label="Chat with SKY STUDIO on WhatsApp" title="Chat on WhatsApp">
+</main><footer><span class="brand">Sky Event Organisation</span><a href="#top">Back to top ↑</a></footer>
+<a class="whatsapp-float" href="https://wa.me/918477993629?text=Hi%20Sky%20Event%20Organisation!%20Could%20you%20share%20your%20availability%2C%20pricing%20and%20details%20of%20the%2015%25%20offer%20for%20my%20event%3F" aria-label="Chat with Sky Event Organisation on WhatsApp" title="Chat on WhatsApp">
   <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
     <path d="M5.4 23.3a12.1 12.1 0 1 1 4.1 4.1L4 29Z" fill="none" stroke="currentColor" stroke-width="2"/>
     <path d="M11 9c-.7 0-1.6 1.3-1.6 2.6 0 3.6 6.6 10.8 11 10.8 1.3 0 2.5-.9 2.6-2.4l-3.8-1.9-1.4 1.6c-2.3-1-4.1-2.9-5.2-5l1.3-1.6L12.3 9Z" fill="currentColor"/>
@@ -120,10 +120,10 @@ const details = document.querySelector("#details");
 document.querySelector("#enquiry").addEventListener("submit", event => {
   event.preventDefault();
   if (!/^[1-9]\d{6,14}$/.test(WHATSAPP_NUMBER)) {
-    document.querySelector("#status").textContent = "WhatsApp bookings will open once the studio adds its contact number.";
+    document.querySelector("#status").textContent = "WhatsApp bookings will open once we add our contact number.";
     return;
   }
-  const message = details.value.trim() || "Hi SKY STUDIO! I’d like to enquire about a shoot.";
+  const message = details.value.trim() || "Hi Sky Event Organisation! I’d like to enquire about an event.";
   openWhatsApp("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message));
 });
 </script>
